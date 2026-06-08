@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+///#INCLUDE> //////
+
+>>>>>>> ae317b2dd0086a49408f1af994c22059aa9c0cb0
 
 #include<bits/stdc++.h>
 using namespace std;
